@@ -1,97 +1,168 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawerLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <com.company.hsk2.FixedVideoView
-        android:id="@+id/videoBackground"
+    <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+        android:layout_height="match_parent">
 
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:fillViewport="true">
-
-        <RelativeLayout
+        <com.company.hsk2.FixedVideoView
+            android:id="@+id/videoBackground"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:padding="24dp">
+            android:layout_height="match_parent" />
 
-            <ImageButton
-                android:id="@+id/btnThemeToggle"
-                android:layout_width="70dp"
-                android:layout_height="70dp"
-                android:layout_alignParentEnd="true"
-                android:layout_marginTop="2dp"
-                android:layout_marginEnd="1dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:contentDescription="Toggle Theme"
-                android:padding="8dp"
-                android:scaleType="fitCenter"
-                android:src="@drawable/theme_icon" />
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
 
-            <LinearLayout
+            <RelativeLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_below="@id/btnThemeToggle"
-                android:layout_marginTop="150dp"
-                android:orientation="vertical">
+                android:padding="24dp">
+
+                <TextView
+                    android:id="@+id/tvWelcome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome!"
+                    android:textSize="50sp"
+                    android:textColor="#2fa7e6"
+                    android:fontFamily="@font/pixelgame"
+                    android:textAllCaps="false"
+                    android:shadowColor="#000000"
+                    android:shadowDx="5"
+                    android:shadowDy="5"
+                    android:shadowRadius="10"
+                    android:layout_marginTop="64dp"
+                    android:layout_centerHorizontal="true"
+                    android:translationX="24dp" />
 
                 <LinearLayout
                     android:layout_width="match_parent"
-                    android:layout_height="120dp"
-                    android:orientation="horizontal"
-                    android:weightSum="3"
-                    android:layout_marginBottom="16dp">
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tvWelcome"
+                    android:layout_marginTop="50dp"
+                    android:orientation="vertical">
 
-                    <ImageButton
-                        android:id="@+id/btnDialogHsk1"
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:layout_margin="8dp"
-                        android:background="?attr/selectableItemBackground"
-                        android:contentDescription="HSK 1"
-                        android:scaleType="fitCenter"
-                        android:src="@drawable/hsk1dialog" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:orientation="horizontal"
+                        android:weightSum="3"
+                        android:layout_marginBottom="16dp">
 
-                    <ImageButton
-                        android:id="@+id/btnDialogHsk2"
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:layout_margin="8dp"
-                        android:background="?attr/selectableItemBackground"
-                        android:contentDescription="HSK 2"
-                        android:scaleType="fitCenter"
-                        android:src="@drawable/hsk2dialog" />
+                        <ImageButton
+                            android:id="@+id/btnDialogHsk1"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:layout_margin="8dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:contentDescription="HSK 1"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/hsk1dialog" />
 
-                    <ImageButton
-                        android:id="@+id/btnDictionary"
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:layout_margin="8dp"
-                        android:background="?attr/selectableItemBackground"
-                        android:contentDescription="Dictionary"
-                        android:scaleType="fitCenter"
-                        android:src="@drawable/dictionary" />
+                        <ImageButton
+                            android:id="@+id/btnDialogHsk2"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:layout_margin="8dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:contentDescription="HSK 2"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/hsk2dialog" />
+
+                        <ImageButton
+                            android:id="@+id/btnDictionary"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:layout_margin="8dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:contentDescription="Dictionary"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/dictionary" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:orientation="horizontal"
+                        android:weightSum="3">
+
+                        <ImageButton android:id="@+id/btnListening" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="8dp" android:background="?attr/selectableItemBackground" android:src="@drawable/listening" android:scaleType="fitCenter" android:contentDescription="Listening" />
+                        <ImageButton android:id="@+id/btnSpeaking" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="8dp" android:background="?attr/selectableItemBackground" android:src="@drawable/speaking" android:scaleType="fitCenter" android:contentDescription="Speaking" />
+                        <ImageButton android:id="@+id/btnWriting" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="8dp" android:background="?attr/selectableItemBackground" android:src="@drawable/writing" android:scaleType="fitCenter" android:contentDescription="Writing" />
+                    </LinearLayout>
                 </LinearLayout>
+            </RelativeLayout>
+        </ScrollView>
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="120dp"
-                    android:orientation="horizontal"
-                    android:weightSum="3">
+        <ImageButton
+            android:id="@+id/btnMenu"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Open Side Panel"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:src="@android:drawable/ic_menu_sort_by_size"
+            app:tint="?android:attr/textColorPrimary" />
 
-                    <ImageButton android:id="@+id/btnListening" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="8dp" android:background="?attr/selectableItemBackground" android:src="@drawable/listening" android:scaleType="fitCenter" android:contentDescription="Listening" />
-                    <ImageButton android:id="@+id/btnSpeaking" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="8dp" android:background="?attr/selectableItemBackground" android:src="@drawable/speaking" android:scaleType="fitCenter" android:contentDescription="Speaking" />
-                    <ImageButton android:id="@+id/btnWriting" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="8dp" android:background="?attr/selectableItemBackground" android:src="@drawable/writing" android:scaleType="fitCenter" android:contentDescription="Writing" />
-                </LinearLayout>
+    </RelativeLayout>
 
-            </LinearLayout>
-        </RelativeLayout>
-    </ScrollView>
-</RelativeLayout>
+    <LinearLayout
+        android:id="@+id/sidePanel"
+        android:layout_width="140dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#99000000"
+        android:orientation="vertical"
+        android:paddingTop="60dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageButton
+            android:id="@+id/btnThemeToggle"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center_horizontal"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Toggle Theme"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/theme_icon" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="24dp" />
+
+        <TextView
+            android:id="@+id/btnSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Settings"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>
