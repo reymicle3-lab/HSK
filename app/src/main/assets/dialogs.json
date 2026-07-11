@@ -20,6 +20,40 @@
               "english": "Hello!"
             }
           ]
+        },
+        {
+          "subtitle": "Dialog 2",
+          "exchanges": [
+            {
+              "speaker": "A",
+              "hanzi": "您好！",
+              "pinyin": "Nín hǎo!",
+              "english": "Hello!"
+            },
+            {
+              "speaker": "B",
+              "hanzi": "你们好！",
+              "pinyin": "Nǐmen hǎo!",
+              "english": "Hello!"
+            }
+          ]
+        },
+        {
+          "subtitle": "Dialog 3",
+          "exchanges": [
+            {
+              "speaker": "A",
+              "hanzi": "对不起！",
+              "pinyin": "Duìbuqǐ!",
+              "english": "I'm sorry!"
+            },
+            {
+              "speaker": "B",
+              "hanzi": "没关系！",
+              "pinyin": "Méi guānxi!",
+              "english": "That's OK!"
+            }
+          ]
         }
       ]
     },
@@ -32,15 +66,15 @@
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "谢谢你！",
-              "pinyin": "Xièxie nǐ!",
+              "hanzi": "谢谢！",
+              "pinyin": "Xièxie!",
               "english": "Thank you!"
             },
             {
               "speaker": "B",
               "hanzi": "不谢！",
               "pinyin": "Bú xiè!",
-              "english": "You're welcome!"
+              "english": "Sure!"
             }
           ]
         },
@@ -49,9 +83,9 @@
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "谢谢！",
-              "pinyin": "Xièxie!",
-              "english": "Thanks!"
+              "hanzi": "谢谢你！",
+              "pinyin": "Xièxie nǐ!",
+              "english": "Thank you!"
             },
             {
               "speaker": "B",
@@ -106,23 +140,6 @@
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "你是中国人吗？",
-              "pinyin": "Nǐ shì Zhōngguórén ma?",
-              "english": "Are you Chinese?"
-            },
-            {
-              "speaker": "B",
-              "hanzi": "我不是中国人，我是美国人。",
-              "pinyin": "Wǒ bú shì Zhōngguórén, wǒ shì Měiguórén.",
-              "english": "No, I am not Chinese. I am American."
-            }
-          ]
-        },
-        {
-          "subtitle": "Dialog 3: 在学校 (In the school)",
-          "exchanges": [
-            {
-              "speaker": "A",
               "hanzi": "你是老师吗？",
               "pinyin": "Nǐ shì lǎoshī ma?",
               "english": "Are you a teacher?"
@@ -132,6 +149,23 @@
               "hanzi": "我不是老师，我是学生。",
               "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuésheng.",
               "english": "No, I am not a teacher. I am a student."
+            }
+          ]
+        },
+        {
+          "subtitle": "Dialog 3: 在学校 (In the school)",
+          "exchanges": [
+            {
+              "speaker": "A",
+              "hanzi": "你是中国人吗？",
+              "pinyin": "Nǐ shì Zhōngguórén ma?",
+              "english": "Are you Chinese?"
+            },
+            {
+              "speaker": "B",
+              "hanzi": "我不是中国人，我是美国人。",
+              "pinyin": "Wǒ bú shì Zhōngguórén, wǒ shì Měiguórén.",
+              "english": "No, I am not Chinese. I am American."
             }
           ]
         }
@@ -163,16 +197,27 @@
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "你好！你叫什么名字？",
-              "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
-              "english": "Hello! What's your name?"
+              "hanzi": "你是哪国人？",
+              "pinyin": "Nǐ shì nǎ guó rén?",
+              "english": "Which country are you from?"
             },
             {
               "speaker": "B",
-              "hanzi": "我叫大卫。",
-              "pinyin": "Wǒ jiào Dàwèi.",
-              "english": "My name is David."
+              "hanzi": "我是美国人。你呢？",
+              "pinyin": "Wǒ shì Měiguó rén. Nǐ ne?",
+              "english": "I'm American. What about you?"
             },
+            {
+              "speaker": "A",
+              "hanzi": "我是中国人。",
+              "pinyin": "Wǒ shì Zhōngguó rén.",
+              "english": "I'm Chinese."
+            }
+          ]
+        },
+        {
+          "subtitle": "Dialog 3: 看照片 (Looking at the photo)",
+          "exchanges": [
             {
               "speaker": "A",
               "hanzi": "他是谁？",
@@ -181,26 +226,21 @@
             },
             {
               "speaker": "B",
-              "hanzi": "他是我的同学，他叫马丁。",
-              "pinyin": "Tā shì wǒ de tóngxué, tā jiào Mǎdīng.",
-              "english": "He is my classmate. His name is Martin."
-            }
-          ]
-        },
-        {
-          "subtitle": "Dialog 3: 在办公室 (In the office)",
-          "exchanges": [
+              "hanzi": "他是我同学。",
+              "pinyin": "Tā shì wǒ tóngxué.",
+              "english": "He is my classmate."
+            },
             {
               "speaker": "A",
-              "hanzi": "她是谁？",
-              "pinyin": "Tā shì shéi?",
-              "english": "Who is she?"
+              "hanzi": "她呢？她是你同学吗？",
+              "pinyin": "Tā ne? Tā shì nǐ tóngxué ma?",
+              "english": "What about her? Is she your classmate?"
             },
             {
               "speaker": "B",
-              "hanzi": "她是我朋友，她是李老师的女儿。",
-              "pinyin": "Tā shì wǒ péngyou, tā shì Lǐ lǎoshī de nǚ'ér.",
-              "english": "She is my friend. She is Teacher Li's daughter."
+              "hanzi": "她不是我同学，她是我朋友。",
+              "pinyin": "Tā bú shì wǒ tóngxué, tā shì wǒ péngyou.",
+              "english": "No, she isn't. She is my friend."
             }
           ]
         }
@@ -232,44 +272,32 @@
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "你女儿今年多大了？",
-              "pinyin": "Nǐ nǚ'ér jīnnián duō dà le?",
-              "english": "How old is your daughter this year?"
+              "hanzi": "你女儿几岁了？",
+              "pinyin": "Nǐ nǚ'ér jǐ suì le?",
+              "english": "How old is your daughter?"
             },
             {
               "speaker": "B",
-              "hanzi": "她今年二十岁了。",
-              "pinyin": "Tā jīnnián èrshí suì le.",
-              "english": "She is twenty years old this year."
-            },
-            {
-              "speaker": "A",
-              "hanzi": "李老师今年多大了？",
-              "pinyin": "Lǐ lǎoshī jīnnián duō dà le?",
-              "english": "How old is Teacher Li this year?"
-            },
-            {
-              "speaker": "B",
-              "hanzi": "她今年五十岁了。",
-              "pinyin": "Tā jīnnián wǔshí suì le.",
-              "english": "She is fifty years old this year."
+              "hanzi": "她今年四岁了。",
+              "pinyin": "Tā jīnnián sì suì le.",
+              "english": "She is four years old."
             }
           ]
         },
         {
-          "subtitle": "Dialog 3: 在学校 (In the school)",
+          "subtitle": "Dialog 3: 在办公室 (In the office)",
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "你的汉语老师今年多大了？",
-              "pinyin": "Nǐ de Hànyǔ lǎoshī jīnnián duō dà le?",
-              "english": "How old is your Chinese teacher this year?"
+              "hanzi": "李老师多大了？",
+              "pinyin": "Lǐ lǎoshī duō dà le?",
+              "english": "How old is Professor Li?"
             },
             {
               "speaker": "B",
-              "hanzi": "她今年三十三岁。",
-              "pinyin": "Tā jīnnián sānshísān suì.",
-              "english": "She is thirty-three years old."
+              "hanzi": "她今年50岁了。",
+              "pinyin": "Tā jīnnián wǔshí suì le.",
+              "english": "She is 50 years old."
             },
             {
               "speaker": "A",
@@ -279,9 +307,9 @@
             },
             {
               "speaker": "B",
-              "hanzi": "她女儿今年九岁。",
-              "pinyin": "Tā nǚ'ér jīnnián jiǔ suì.",
-              "english": "Her daughter is nine years old this year."
+              "hanzi": "她女儿今年20岁。",
+              "pinyin": "Tā nǚ'ér jīnnián èrshí suì.",
+              "english": "Her daughter is 20."
             }
           ]
         }
@@ -414,7 +442,7 @@
           ]
         },
         {
-          "subtitle": "Dialog 2: 在办公室 (In the office)",
+          "subtitle": "Dialog 2: 看日历 (Look at the calendar)",
           "exchanges": [
             {
               "speaker": "A",
@@ -424,21 +452,21 @@
             },
             {
               "speaker": "B",
-              "hanzi": "昨天是八月三十一号，星期二。",
-              "pinyin": "Zuótiān shì bāyuè sānshíyī hào, xīngqī'èr.",
-              "english": "Yesterday was August 31st, Tuesday."
+              "hanzi": "昨天是8月31号，星期二。",
+              "pinyin": "Zuótiān shì bā yuè sānshíyī hào, xīngqī'èr.",
+              "english": "It was Tuesday, August 31st."
             },
             {
               "speaker": "A",
-              "hanzi": "明天是几月几号？",
-              "pinyin": "Míngtiān shì jǐ yuè jǐ hào?",
-              "english": "What is the date tomorrow?"
+              "hanzi": "明天呢？",
+              "pinyin": "Míngtiān ne?",
+              "english": "What about tomorrow?"
             },
             {
               "speaker": "B",
-              "hanzi": "明天是九月二号，星期四。",
-              "pinyin": "Míngtiān shì jiǔyuè èr hào, xīngqīsì.",
-              "english": "Tomorrow is September 2nd, Thursday."
+              "hanzi": "明天是9月2号，星期四。",
+              "pinyin": "Míngtiān shì jiǔ yuè èr hào, xīngqīsì.",
+              "english": "Tomorrow is Thursday, September 2nd."
             }
           ]
         },
@@ -623,7 +651,7 @@
             {
               "speaker": "B",
               "hanzi": "我儿子在医院工作，他是医生。",
-              "pinyin": "Wǒ érzi zài yīyuàn gōngzuò, tā Extrù shì yīshēng.",
+              "pinyin": "Wǒ érzi zài yīyuàn gōngzuò, tā shì yīshēng.",
               "english": "My son works in a hospital, he is a doctor."
             }
           ]
@@ -697,27 +725,27 @@
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "前面那个人是谁？",
-              "pinyin": "Qiánmiàn nàge rén shì shéi?",
-              "english": "Who is the person in front?"
+              "hanzi": "前面那个人叫什么名字？",
+              "pinyin": "Qiánmiàn nàge rén jiào shénme míngzi?",
+              "english": "Who is the person in the front?"
             },
             {
               "speaker": "B",
-              "hanzi": "他叫张哲，在学校工作。",
-              "pinyin": "Tā jiào Zhāng Zhé, zài xuéxiào gōngzuò.",
-              "english": "His name is Zhang Zhe, he works at the school."
+              "hanzi": "她叫王方，在医院工作。",
+              "pinyin": "Tā jiào Wáng Fāng, zài yīyuàn gōngzuò.",
+              "english": "Her name is Wang Fang, she works in a hospital."
             },
             {
               "speaker": "A",
-              "hanzi": "后面那个人是谁？",
-              "pinyin": "Hòumiàn nàge rén shì shéi?",
-              "english": "Who is the person behind?"
+              "hanzi": "后面那个人呢？他叫什么名字？",
+              "pinyin": "Hòumiàn nàge rén ne? Tā jiào shénme míngzi?",
+              "english": "What about the person at the back? What's his name?"
             },
             {
               "speaker": "B",
-              "hanzi": "她叫谢朋，在商店工作。",
+              "hanzi": "他叫谢朋，在商店工作。",
               "pinyin": "Tā jiào Xiè Péng, zài shāngdiàn gōngzuò.",
-              "english": "Her name is Xie Peng, she works at a shop."
+              "english": "His name is Xie Peng, he works in a store."
             }
           ]
         },
@@ -786,7 +814,7 @@
           ]
         },
         {
-          "subtitle": "Dialog 2: 在客厅 (In the living room)",
+          "subtitle": "Dialog 2: 在家 (At home)",
           "exchanges": [
             {
               "speaker": "A",
@@ -796,21 +824,21 @@
             },
             {
               "speaker": "B",
-              "hanzi": "下午五点多。",
-              "pinyin": "Xiàwǔ wǔ diǎn duō.",
-              "english": "After 5 o'clock in the afternoon."
+              "hanzi": "下午五点。",
+              "pinyin": "Xiàwǔ wǔ diǎn.",
+              "english": "At five o'clock in the afternoon."
             },
             {
               "speaker": "A",
               "hanzi": "我们什么时候去看电影？",
               "pinyin": "Wǒmen shénme shíhou qù kàn diànyǐng?",
-              "english": "When are we going to watch the movie?"
+              "english": "When are we going to see the movie?"
             },
             {
               "speaker": "B",
               "hanzi": "六点三十分。",
               "pinyin": "Liù diǎn sānshí fēn.",
-              "english": "6:30."
+              "english": "At half past six."
             }
           ]
         },
@@ -856,31 +884,31 @@
       "title": "Chapter 12:\n明天天气怎么样\nWhat will the weather be like tomorrow?",
       "dialogs": [
         {
-          "subtitle": "Dialog 1: 在外面 (Outside)",
+          "subtitle": "Dialog 1: 在路上 (On the road)",
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "昨天天气怎么样？",
-              "pinyin": "Zuótiān tiānqì zěnmeyàng?",
-              "english": "How was the weather yesterday?"
+              "hanzi": "昨天北京的天气怎么样？",
+              "pinyin": "Zuótiān Běijīng de tiānqì zěnmeyàng?",
+              "english": "How was the weather in Beijing yesterday?"
             },
             {
               "speaker": "B",
-              "hanzi": "昨天热，下雨了。",
-              "pinyin": "Zuótiān rè, xià yǔ le.",
-              "english": "Yesterday was hot and it rained."
+              "hanzi": "太热了。",
+              "pinyin": "Tài rè le.",
+              "english": "It was too hot."
             },
             {
               "speaker": "A",
-              "hanzi": "明天天气怎么样？",
-              "pinyin": "Míngtiān tiānqì zěnmeyàng?",
-              "english": "What will the weather be like tomorrow?"
+              "hanzi": "明天呢？明天天气怎么样？",
+              "pinyin": "Míngtiān ne? Míngtiān tiānqì zěnmeyàng?",
+              "english": "What about tomorrow? What will the weather be like tomorrow?"
             },
             {
               "speaker": "B",
               "hanzi": "明天天气很好，不冷不热。",
               "pinyin": "Míngtiān tiānqì hěn hǎo, bù lěng bú rè.",
-              "english": "Tomorrow's weather will be very good, neither cold nor hot."
+              "english": "It will be fine, neither cold nor hot."
             }
           ]
         },
@@ -978,48 +1006,60 @@
           ]
         },
         {
-          "subtitle": "Dialog 2: 在家里 (At home)",
+          "subtitle": "Dialog 2: 在咖啡馆儿 (In a coffee house)",
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "那个正在打电话的是谁？",
-              "pinyin": "Nàge zhèngzài dǎ diànhuà de shì shéi?",
-              "english": "Who is that person on the phone?"
+              "hanzi": "昨天上午你在做什么呢？",
+              "pinyin": "Zuótiān shàngwǔ nǐ zài zuò shénme ne?",
+              "english": "What were you doing yesterday morning?"
             },
             {
               "speaker": "B",
-              "hanzi": "是张老师，他在听老师说话呢。",
-              "pinyin": "Shì Zhāng lǎoshī, tā zài tīng lǎoshī shuōhuà ne.",
-              "english": "That's Teacher Zhang, he is listening to his teacher talk."
+              "hanzi": "我在睡觉呢。你呢？",
+              "pinyin": "Wǒ zài shuì jiào ne. Nǐ ne?",
+              "english": "I was sleeping. What about you?"
+            },
+            {
+              "speaker": "A",
+              "hanzi": "我在家看电视呢。你喜欢看电视吗？",
+              "pinyin": "Wǒ zài jiā kàn diànshì ne. Nǐ xǐhuan kàn diànshì ma?",
+              "english": "I was watching TV at home. Do you like watching TV?"
+            },
+            {
+              "speaker": "B",
+              "hanzi": "我不喜欢看电视，我喜欢看电影。",
+              "pinyin": "Wǒ bù xǐhuan kàn diànshì, wǒ xǐhuan kàn diànyǐng.",
+              "english": "No, I don't. I like seeing movies."
             }
           ]
         },
         {
-          "subtitle": "Dialog 3: 在外面 (Outside)",
+          "subtitle": "Dialog 3: 在学校办公室 (In the school office)",
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "昨天下午你去看电影了吗？",
-              "pinyin": "Zuótiān xiàwǔ nǐ qù kàn diànyǐng le ma?",
-              "english": "Did you go to see a movie yesterday afternoon?"
+              "hanzi": "82304155，这是李老师的电话吗？",
+              "pinyin": "82304155, zhè shì Lǐ lǎoshī de diànhuà ma?",
+              "english": "82304155. Is that Ms. Li's telephone number?"
             },
             {
               "speaker": "B",
-              "hanzi": "没去，我在家里看电视呢。",
-              "pinyin": "Méi qù, wǒ zài jiālǐ kàn diànshì ne.",
-              "english": "No, I stayed home watching TV."
+              "hanzi": "不是。她的电话是82304156。",
+              "pinyin": "Bú shì. Tā de diànhuà shì 82304156.",
+              "english": "No. Her number is 82304156."
             },
             {
               "speaker": "A",
-              "hanzi": "他呢？他在做什么？",
-              "pinyin": "Tā ne? Tā zài zuò shénme?",
-              "english": "What about him? What was he doing?"
+              "hanzi": "好，我现在给她打电话。",
+              "pinyin": "Hǎo, wǒ xiànzài gěi tā dǎ diànhuà.",
+              "english": "OK. I'll call her right now."
             },
             {
               "speaker": "B",
-              "hanzi": "他在吃药呢，他生病了。",
-              "pinyin": "Tā zài chī yào ne, tā shēng bìng le.",
-              "english": "He was taking medicine, he was sick."
+              "hanzi": "她在工作呢，你下午打吧。",
+              "pinyin": "Tā zài gōngzuò ne, nǐ xiàwǔ dǎ ba.",
+              "english": "She is working. Call her in the afternoon."
             }
           ]
         }
@@ -1030,7 +1070,7 @@
       "title": "Chapter 14:\n她买了不少衣服\nShe has bought a lot of clothes",
       "dialogs": [
         {
-          "subtitle": "Dialog 1: 在商店 (In a store)",
+          "subtitle": "Dialog 1: 在宿舍 (In the dorm)",
           "exchanges": [
             {
               "speaker": "A",
@@ -1042,7 +1082,7 @@
               "speaker": "B",
               "hanzi": "我去商店买东西了。",
               "pinyin": "Wǒ qù shāngdiàn mǎi dōngxi le.",
-              "english": "I went to the store to buy things."
+              "english": "I went shopping."
             },
             {
               "speaker": "A",
@@ -1053,8 +1093,8 @@
             {
               "speaker": "B",
               "hanzi": "我买了一点儿苹果。",
-              "pinyin": "W推 mǎile yìdiǎnr píngguǒ.",
-              "english": "I bought a few apples."
+              "pinyin": "Wǒ mǎile yìdiǎnr píngguǒ.",
+              "english": "I bought some apples."
             }
           ]
         },
@@ -1092,15 +1132,15 @@
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "王小姐买什么了？",
-              "pinyin": "Wáng xiǎojiě mǎi shénme le?",
-              "english": "What did Miss Wang buy?"
+              "hanzi": "王方的衣服太漂亮了！",
+              "pinyin": "Wáng Fāng de yīfu tài piàoliang le!",
+              "english": "Wang Fang's dress is so pretty!"
             },
             {
               "speaker": "B",
-              "hanzi": "她买了不少衣服。",
-              "pinyin": "Tā mǎile bùshǎo yīfu.",
-              "english": "She bought quite a lot of clothes."
+              "hanzi": "是啊，她买了不少衣服。",
+              "pinyin": "Shì a, tā mǎile bùshǎo yīfu.",
+              "english": "Yes. She has bought quite a few clothes."
             },
             {
               "speaker": "A",
@@ -1110,9 +1150,9 @@
             },
             {
               "speaker": "B",
-              "hanzi": "我没买，这些都是王小姐的东西。",
-              "pinyin": "Wǒ méi mǎi, zhèxiē dōu shì Wáng xiǎojiě de dōngxi.",
-              "english": "I didn't buy anything, these are all Miss Wang's things."
+              "hanzi": "我没买，这些都是王方的东西。",
+              "pinyin": "Wǒ méi mǎi, zhèxiē dōu shì Wáng Fāng de dōngxi.",
+              "english": "I bought nothing. All these are Wang Fang's stuff."
             }
           ]
         }
@@ -1123,7 +1163,7 @@
       "title": "Chapter 15:\n我是坐出租车来的\nI came by taxi",
       "dialogs": [
         {
-          "subtitle": "Dialog 1: 在学校 (In the school)",
+          "subtitle": "Dialog 1: 在餐桌旁 (At the dining table)",
           "exchanges": [
             {
               "speaker": "A",
@@ -1133,32 +1173,32 @@
             },
             {
               "speaker": "B",
-              "hanzi": "我们是二0一一年九月认识的。",
-              "pinyin": "Wǒmen shì èr líng yī yī nián jiǔyuè rènshi de.",
-              "english": "We met in September 2011."
+              "hanzi": "我们是2011年9月认识的。",
+              "pinyin": "Wǒmen shì èrlíngyīyī nián jiǔ yuè rènshi de.",
+              "english": "We met in September, 2011."
             },
             {
               "speaker": "A",
               "hanzi": "你们在哪儿认识的？",
               "pinyin": "Nǐmen zài nǎr rènshi de?",
-              "english": "Where did you meet?"
+              "english": "Where did you meet each other?"
             },
             {
               "speaker": "B",
               "hanzi": "我们是在学校认识的，她是我大学同学。",
-              "pinyin": "Wǒmen Extrù zài xuéxiào rènshi de, tā shì wǒ dàxué tóngxué.",
-              "english": "We met at school, she was my university classmate."
+              "pinyin": "Wǒmen shì zài xuéxiào rènshi de, tā shì wǒ dàxué tóngxué.",
+              "english": "We met in our university. She was my classmate."
             }
           ]
         },
         {
-          "subtitle": "Dialog 2: 在饭馆 (In a restaurant)",
+          "subtitle": "Dialog 2: 在饭店门口 (Outside a hotel)",
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "你们是怎么来饭馆 of 的？",
-              "pinyin": "Nǐmen shì zěnme lái fànguǎn de?",
-              "english": "How did you get to the restaurant?"
+              "hanzi": "你们是怎么来饭店的？",
+              "pinyin": "Nǐmen shì zěnme lái fàndiàn de?",
+              "english": "How did you come here?"
             },
             {
               "speaker": "B",
@@ -1174,9 +1214,9 @@
             },
             {
               "speaker": "B",
-              "hanzi": "他是和朋友一块儿开车来的。",
-              "pinyin": "Tā shì hé péngyou yíkuàir kāi chē lái de.",
-              "english": "He drove here together with his friends."
+              "hanzi": "他是和朋友一起开车来的。",
+              "pinyin": "Tā shì hé péngyou yìqǐ kāi chē lái de.",
+              "english": "He drove here with his friend."
             }
           ]
         },
@@ -1185,27 +1225,27 @@
           "exchanges": [
             {
               "speaker": "A",
-              "hanzi": "很高兴认识您，李小姐。",
-              "pinyin": "Hěn gāoxìng rènshi nín, Lǐ xiǎojiě.",
-              "english": "Very nice to meet you, Miss Li."
+              "hanzi": "很高兴认识您！李小姐。",
+              "pinyin": "Hěn gāoxìng rènshi nín! Lǐ xiǎojiě.",
+              "english": "Nice to meet you, Miss Li."
             },
             {
               "speaker": "B",
-              "hanzi": "认识您我也很高兴。",
-              "pinyin": "Rènshi nín wǒ yě hěn gāoxìng.",
+              "hanzi": "认识您我也很高兴！",
+              "pinyin": "Rènshi nín wǒ yě hěn gāoxìng!",
               "english": "Nice to meet you too."
             },
             {
               "speaker": "A",
               "hanzi": "听张先生说，您是坐飞机来北京的？",
               "pinyin": "Tīng Zhāng xiānsheng shuō, nín shì zuò fēijī lái Běijīng de?",
-              "english": "I heard Mr. Zhang say that you came to Beijing by plane?"
+              "english": "Mr. Zhang said you came to Beijing by plane, didn't you?"
             },
             {
               "speaker": "B",
-              "hanzi": "对，我是昨天坐飞机来的。",
-              "pinyin": "Duì, wǒ shì zuótiān zuò fēijī lái de.",
-              "english": "Yes, I flew here yesterday."
+              "hanzi": "是的。",
+              "pinyin": "Shì de.",
+              "english": "Yes, I did."
             }
           ]
         }
@@ -3024,7 +3064,7 @@
             },
             {
               "speaker": "A",
-              "hanzi": "都等 ella 半个小时了！",
+              "hanzi": "都等她半个小时了！",
               "pinyin": "Dōu děng tā bàn ge xiǎoshí le!",
               "english": "We've already waited for half an hour."
             },
@@ -3048,7 +3088,7 @@
             {
               "speaker": "B",
               "hanzi": "好的。快要下雨了，你路上慢点儿。",
-              "pinyin": "Hǎo de. Kuàiyào xià yǔ le, nǐ lùshang慢 diǎnr.",
+              "pinyin": "Hǎo de. Kuàiyào xià yǔ le, nǐ lùshang màn diǎnr.",
               "english": "OK. It's going to rain. Be careful on your way."
             },
             {
